@@ -5,7 +5,6 @@
 **Learn**
 - [Introduction to DevReady](Introduction-to-DevReady)
 - [Introduction to .flux](Introduction-to-.flux)
-- [The Three Layers](The-Three-Layers)
 - [Composition (LIVRPS)](Composition-LIVRPS)
 - [Self-Description](Self-Description)
 
