@@ -1,5 +1,3 @@
-# Introduction to .flux
-
 ## What is a `.flux` file?
 
 A `.flux` file is a **self-describing, append-only binary store** that holds one
