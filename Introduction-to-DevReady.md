@@ -1,5 +1,3 @@
-# Introduction to DevReady
-
 ## What is DevReady?
 
 **DevReady** (Development-Ready) is an asset standard that upgrades NVIDIA's
