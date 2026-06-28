@@ -7,7 +7,7 @@
 - [Introduction to .flux](Introduction-to-.flux)
 - [The Three Layers](The-Three-Layers)
 - [Composition (LIVRPS)](Composition-LIVRPS)
-- [Self-Description](Self-Description)
+- [Self-Description(Agent-Native)](Self-Description(Agent-Native))
 
 **Guides**
 - [Getting Started](Getting-Started)
